@@ -4,7 +4,8 @@
 
 ## Usage
 * [[Overview]]
-* Control fields
+* Toolbox
+* [[Control fields]]
 * Note fields
 * Channels
 * Properties and play mode
