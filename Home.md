@@ -3,7 +3,7 @@
 * [[Compiling]]
 
 ## Usage
-* Overview
+* [[Overview]]
 * Control fields
 * Note fields
 * Channels
