@@ -4,7 +4,7 @@
 
 ## Usage
 * [[Overview]]
-* Toolbox
+* [[Toolbox]]
 * [[Control fields]]
 * Note fields
 * Channels
