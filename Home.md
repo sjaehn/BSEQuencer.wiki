@@ -1,5 +1,5 @@
 ## Getting started
-* Getting B.SEQuencer
+* [[Getting B.SEQuencer]]
 * Compiling
 
 ## Usage
