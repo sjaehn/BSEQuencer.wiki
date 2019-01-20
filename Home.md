@@ -6,9 +6,9 @@
 * [[Overview]]
 * [[Toolbox]]
 * [[Control fields]]
-* Note fields
-* Channels
-* Properties and play mode
+* [[Note fields]]
+* [[Channels]]
+* [[Properties and play mode]]
 
 ## Contribute
 
