@@ -6,7 +6,7 @@ B.SEQuencer may run in two different modes:
 The sequencer can be stopped or restarted by pressing the play / stop button.
 
 ### Autoplay
-In the autoplay mode, B.SEQuencer continuously runs until it will be stopped by pressing the stop button or a stop button in the control field is reached.
+In the autoplay mode, B.SEQuencer continuously runs until it will be stopped by pressing the stop button or a stop button in the control field is reached. Technically, a virtual MIDI input continuously plays the root note (see global properties) in autoplay mode.
 
 You can set up the autoplay parameters:
 * Beats per min
@@ -15,8 +15,8 @@ You can set up the autoplay parameters:
 ### Host controlled
 In this mode, all relevant data (beats per minute, beats per bar, speed) will provided by the host system. Playing will be controlled via an incoming MIDI input signal (= key pressed). This mode requires Jack transport.
 
-## General properties
-In the general properties section, you can set the: 
+## Global properties
+In the global properties section, you can set the: 
 * Number of steps per beat, and the
 * Key by setting its
   * Root note,
