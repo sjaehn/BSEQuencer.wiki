@@ -22,7 +22,7 @@ The optional symbols contain information about how to continue after playing (or
 | ◀ | Sets reverse playing. |
 | ● | Sets a jump marker. It will be associated with its closest jump button (s). |
 | ●● | Sets a general jump marker. It will be associated with all jump buttons, unless a ●-button is closer. |
-| ▶▶● | Jumps to the next jump marker in forward direction associated with this jump button. |
-| ●◀◀ | Jumps to the next jump marker in backward direction associated with this jump button. |
+| ▶▶● | Jumps to the next jump marker in forward direction associated with this jump button on its first passage. Continues normally on the second passage of this jump button. |
+| ●◀◀ | Jumps to the next jump marker in backward direction associated with this jump button on its first passage. Continues normally on the second passage of this jump button. |
 | ✖ | Skips the step and jumps to the next step in playing direction. |
 | ◼ | Stops playing. |
