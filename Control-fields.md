@@ -9,7 +9,8 @@ By **right** clicking at a control in the matrix you pick this control as it wil
 
 
 ### Buttons
-There are 9 different control buttons you can use in B.SEQuencer. The symbols contain information for the playback system:
+There are 8 different control buttons you can use in B.SEQuencer. The symbols contain information for the playback system:
+
 | Symbol | Feature |
 | --- | --- |
 | ▶ | Sets forward playing after this step. |
