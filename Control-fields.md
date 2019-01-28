@@ -1,28 +1,22 @@
 ### Usage
-You can select a control button by left clicking it in the toolbox. Set the button by **left** clicking at the desired position in the control fields (line 1 of the matrix). Left clicking the the button in the control fields for a second time will delete this button.  
+Control fields control the playback of the respective row. You can control each row individually, if you want. If you want to control all rows in the same way, put the respective control to all rows. 
 
-By **right** clicking at a button in in the control fields you pick this button as it will be shown in the toolbox
+You can select a control by left clicking its button in the toolbox. Set the control by **left** clicking at the desired position in the matrix. If the "Whole step" button is additionally pressed, the selected control will be control will be put to all rows of the step.
+
+Left clicking the selected control matrix for a second time will delete this control.  
+
+By **right** clicking at a control in the matrix you pick this control as it will be shown in the toolbox.
+
 
 ### Buttons
-There are 10 different control buttons you can use in B.SEQuencer. These buttons are grouped in three classes with different colors.
-
-The colors define if a step is played, played mutely, or not played:
-
-| Color | Feature |
-| --- | --- |
-| black | Mutely plays the step and continues playing with the next step. |
-| green | Plays the step and continues playing with the next step. Optionally, it additionally handles an event defined by the buttons symbol. |
-| red | Does not play the step but handles an event defined by the buttons symbol. |
-
-The optional symbols contain information about how to continue after playing (or not playing) the step:
-
+There are 9 different control buttons you can use in B.SEQuencer. The symbols contain information for the playback system:
 | Symbol | Feature |
 | --- | --- |
-| ▶ | Sets forward playing. |
-| ◀ | Sets reverse playing. |
+| ▶ | Sets forward playing after this step. |
+| ◀ | Sets reverse playing after this step. |
 | ● | Sets a jump marker. It will be associated with its closest jump button (s). |
 | ●● | Sets a general jump marker. It will be associated with all jump buttons, unless a ●-button is closer. |
-| ▶▶● | Jumps to the next jump marker in forward direction associated with this jump button on its first passage. Continues normally on the second passage of this jump button. |
-| ●◀◀ | Jumps to the next jump marker in backward direction associated with this jump button on its first passage. Continues normally on the second passage of this jump button. |
-| ✖ | Skips the step and jumps to the next step in playing direction. |
-| ◼ | Stops playing. |
+| ▶▶● | Jumps to the next jump marker in forward direction associated with this jump button on its first passage  after this step. Continues normally on the second passage of this jump button. |
+| ●◀◀ | Jumps to the next jump marker in backward direction associated with this jump button on its first passage  after this step. Continues normally on the second passage of this jump button. |
+| ✖ | Skips the step and jumps to the next step in playing direction, immediately. |
+| ◼ | Stops playing, immediately. |
