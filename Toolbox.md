@@ -15,7 +15,7 @@ You can select between four (plus one empty) channels to set notes.
 You can select one of the given control buttons. Control buttons will be used to define the playback.
 
 ### Edit buttons
-Select first one out of the four edit buttons (pick, cut, copy, paste). On click on (pick, paste) or drag over (cut, copy, paste) the pattern matrix, you apply the previously selected edit button.
+Select first one out of the four edit buttons (pick, cut, copy, paste). On click on or drag over the pattern matrix, you apply the previously selected edit button.
 
 ### Octave
 The note will be pitched by the number of octaves set with this dial.
