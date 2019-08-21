@@ -5,8 +5,7 @@
 ## Usage
 * [[Overview]]
 * [[Toolbox]]
-* [[Control fields]]
-* [[Note fields]]
+* [[Pattern]]
 * [[Channels]]
 * [[Properties and play mode]]
 
