@@ -1,6 +1,6 @@
 ## Getting started
 * [[Getting B.SEQuencer]]
-* [[Compiling]]
+* [[Installation / compiling | Compiling]]
 
 ## Usage
 * [[Overview]]
