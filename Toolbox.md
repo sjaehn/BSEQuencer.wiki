@@ -15,7 +15,19 @@ You can select between four (plus one empty) channels to set notes.
 You can select one of the given control buttons. Control buttons will be used to define the playback.
 
 ### Edit buttons
-Select first one out of the four edit buttons (pick, cut, copy, paste). On click on or drag over the pattern matrix, you apply the previously selected edit button.
+There are in total nine edit buttons. The pick, select, and paste buttons take effect on selection of a pad or a region afterwards. Reset, undo, and redo applies directly.
+
+| Button | Feature |
+| --- | --- |
+| Pick | Select a pad, pick its settings (channel, octave, velocity, and duration) and apply it in the toolbox settings. |
+| Select & cut | Select a region and cut it into the clipboard. |
+| Select & copy | Select a region and copy it into the clipboard. |
+| Select & X flip | Select a region, flip it horizontally and copy it into the clipboard. |
+| Select & Y flip | Select a region, flip it vertically and copy it into the clipboard. |
+| Paste | Select a pad and paste the clipboard content starting from the position of the selected pad. |
+| Reset | Clears (resets) the pattern. |
+| Undo | Undo last edit. |
+| Redo | Redo last undone edit. |
 
 ### Octave
 The note will be pitched by the number of octaves set with this dial.
