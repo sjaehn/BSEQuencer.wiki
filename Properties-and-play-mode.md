@@ -13,7 +13,7 @@ You can set up the autoplay parameters:
 * Beats per bar
 
 ### Host controlled
-In this mode, all relevant data (beats per minute, beats per bar, speed) will provided by the host system. Playing will be controlled via an incoming MIDI input signal (= key pressed). This mode requires Jack transport.
+In this mode, all relevant data (beats per minute, beats per bar) will provided by the host system. Playing will be controlled via an incoming MIDI input signal (= key pressed).
 
 In the host controlled mode you can set up the parameter:
 * MIDI input channel
