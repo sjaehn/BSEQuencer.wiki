@@ -8,6 +8,7 @@
 * [[Pattern]]
 * [[Channels]]
 * [[Properties and play mode]]
+* [[Scale and drumkit editor]]
 
 ## Contribute
 
