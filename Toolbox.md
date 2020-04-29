@@ -20,6 +20,7 @@ There are in total nine edit buttons. The pick, select, and paste buttons take e
 | Button | Feature |
 | --- | --- |
 | Pick | Select a pad, pick its settings (channel, octave, velocity, and duration) and apply it in the toolbox settings. |
+| Merge / split | Select a region and merge (or split) the selected pads. |
 | Select & cut | Select a region and cut it into the clipboard. |
 | Select & copy | Select a region and copy it into the clipboard. |
 | Select & X flip | Select a region, flip it horizontally and copy it into the clipboard. |
