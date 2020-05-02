@@ -3,7 +3,7 @@ B.SEQuencer provides a selectable size pattern in 8x16, 16x16, 24x16, or 32x16. 
 ### Channels
 There are five channel buttons available. Their colors represents the B.SEQuencer channels. The additional black button will delete the matrix - channel association.
 
-The brightness of a button shown in the note fields represents its velocity parameter.
+The brightness of a pad shown in the note fields represents its velocity parameter. And the width of a pad represents its duration.
 
 ### Controls
 Controls control the playback of the respective row. You can control each row individually, if you want. If you want to control all rows in the same way, put the respective control to all rows ("Whole step" button). 
