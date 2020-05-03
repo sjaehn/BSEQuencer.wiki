@@ -22,7 +22,9 @@ There are 8 different control buttons you can use in B.SEQuencer. The symbols co
 | ◼ | Stops playing, immediately. |
 
 ### Usage
-You can select a channel or control button by left clicking it in the toolbox. Set the button by left clicking at the desired position in the pattern matrix. This will also also transfer all properties from the toolbox to the button in the pattern matrix. Left clicking the the button in the matrix with identical properties for a second time will delete this button. By **Right** clicking at a field in the pattern matrix you pick this fields properties as it will be shown in the toolbox.
+You can select a channel or control button by **left clicking** it in the toolbox. Set the pad by **left clicking** at the desired position in the pattern matrix. This will also also transfer all properties from the toolbox to the pad in the pattern matrix. Use the mouse wheel to change the pad properties to change the pad properties in the pattern matrix. **Wheel scrolling** will change the pad velocity. **SHIFT + wheel scrolling** changes the pad duration.
+
+**Left clicking** the the button in the matrix with identical properties for a second time will delete this button. By **right clicking** at a field in the pattern matrix you pick this fields properties as it will be shown in the toolbox.
 
 If you set a control and the "Whole step" button is additionally pressed, the selected control will be control will be put to all rows of the step.
 
