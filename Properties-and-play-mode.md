@@ -17,6 +17,9 @@ In this mode, all relevant data (beats per minute, beats per bar) will provided 
 
 In the host controlled mode you can set up the parameter:
 * MIDI input channel
+* On NOTE ON
+
+On NOTE ON defines what happens if the plugin receives a MIDI NOTE ON signal (= key pressed). There are three ways to handle it. Either always start from the first step of the pattern if the respective key is pressed (**Restart**). This may result in a slight asynchrony if other keys are pressed too. Or start from the first step and synchronize with running steps if also other keys are pressed (**Restart & sync**). Or continue from the running step (**Continue**).
 
 ## Global properties
 In the global properties section, you can set the: 
