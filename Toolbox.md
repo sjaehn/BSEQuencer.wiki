@@ -4,9 +4,11 @@ The toolbox contains:
 * Control buttons
 * Channel (note) buttons
 * Edit buttons
-* Octave (note buttons only)
-* Velocity (note buttons only)
-* Duration (note buttons only)
+* Gate
+* Note
+* Octave
+* Velocity
+* Duration
 
 ### Channel (note) buttons
 You can select between four (plus one empty) channels to set notes.
@@ -30,11 +32,17 @@ There are in total nine edit buttons. The pick, select, and paste buttons take e
 | Undo | Undo last edit. |
 | Redo | Redo last undone edit. |
 
+### Gate
+Defines the probability if the pad is played or not. If gate is set to 1, the pad will always be played if it is on the turn. If the gate is set to 0, the pad will never be played.
+
+### Note
+The note defined by the pad position will be pitched by the number of notes within the defined scale (see properties section) set with this dial. You can also add randomness to this feature by dragging or scrolling the tips / arrows just outside the dial.
+
 ### Octave
-The note will be pitched by the number of octaves set with this dial.
+The note defined by the pad position will be pitched by the number of octaves set with this dial. You can also add randomness to this feature by dragging or scrolling the tips / arrows just outside the dial.
 
 ### Velocity
-Factor of velocity the MIDI input (or autoplay) velocity will be multiplied with.
+Factor of velocity the MIDI input (or autoplay) velocity will be multiplied with. You can also add randomness to this feature by dragging or scrolling the tips / arrows just outside the dial.
 
 ### Duration
-Duration (as fraction of one step) the note will be played.
+Duration (as fraction of one step) the note will be played. You can also add randomness to this feature by dragging or scrolling the tips / arrows just outside the dial.
