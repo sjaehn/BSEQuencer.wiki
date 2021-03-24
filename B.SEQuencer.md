@@ -10,6 +10,10 @@
 * [[Properties and play mode]]
 * [[Scale and drumkit editor]]
 
+## Presets
+* [[Factory presets]]
+* [[Import patterns]]
+
 ## Contribute
 
 
