@@ -1,0 +1,3 @@
+B.SEQuenzr is shipped with 49 factory presets. In these preset collection you will find 16 classic and popular arpeggios including banjo rolls and the Alberti bass. In addition, there are 33 drum kits for Disco, Techno, Rock, Jazz, Samba, Bembe, Bossa Nova, and Waltz.
+
+Feel free to create your own presets and to submit them as a [pull request](https://github.com/sjaehn/BSEQuencer/pulls) to B.SEQuenzr.
